@@ -6,7 +6,7 @@ vlans = [
 ]
 
 def unnamed_vlans(vlans):
-    result=[]
+    result = []
     for vlan in vlans:
         if vlan["name"] == "":
             result.append(vlan["id"])
